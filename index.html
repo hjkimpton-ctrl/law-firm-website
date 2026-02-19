@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cantrel Kimpton Law | Attorneys at Law</title>
+
+<style>
+
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+header {
+    background-color: #0b1f3a;
+    color: white;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+nav {
+    background-color: #13294b;
+    padding: 12px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+.hero {
+    background: linear-gradient(rgba(11,31,58,0.8), rgba(11,31,58,0.8)),
+    url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 36px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 20px 0;
+    border-left: 5px solid #0b1f3a;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+button {
+    background-color: #0b1f3a;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #d4af37;
+    color: black;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+}
+
+footer {
+    background-color: #0b1f3a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Cantrel Kimpton Law</h1>
+    <p>Integrity. Advocacy. Results.</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#practice">Practice Areas</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Protecting Your Rights</h2>
+    <p>Dedicated legal representation you can trust.</p>
+    <button onclick="scrollToContact()">Schedule Consultation</button>
+</section>
+
+<div class="container">
+
+<section id="about">
+    <div class="card">
+        <h2>About Our Firm</h2>
+        <p>
+            Cantrel Kimpton Law provides professional legal services with a commitment to excellence, integrity, and results.
+        </p>
+
+        <p>
+            We represent individuals and businesses with diligence and aggressive advocacy while maintaining the highest ethical standards.
+        </p>
+    </div>
+</section>
+
+<section id="practice">
+
+    <div class="card">
+        <h2>Practice Areas</h2>
+
+        <p>• Criminal Defense</p>
+        <p>• Family Law</p>
+        <p>• Civil Litigation</p>
+        <p>• Personal Injury</p>
+        <p>• Contract Law</p>
+        <p>• Constitutional Law</p>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <div class="card">
+
+        <h2>Contact Us</h2>
+
+        <form onsubmit="submitForm(event)">
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="email" placeholder="Email" required>
+
+            <input type="text" placeholder="Phone Number">
+
+            <textarea placeholder="How can we help you?" required></textarea>
+
+            <button type="submit">Request Consultation</button>
+
+        </form>
+
+        <p id="response"></p>
+
+    </div>
+
+</section>
+
+</div>
+
+<footer>
+    <p>© 2026 Cantrel Kimpton Law</p>
+</footer>
+
+<script>
+
+function scrollToContact() {
+    document.getElementById("contact").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function submitForm(event) {
+    event.preventDefault();
+
+    document.getElementById("response").innerText =
+        "Your consultation request has been submitted. We will contact you shortly.";
+}
+
+</script>
+
+</body>
+</html>
